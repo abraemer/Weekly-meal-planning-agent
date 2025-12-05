@@ -1,0 +1,59 @@
+[
+    {
+        "recipe_name": "Vegetable Stir Fry",
+        "original_recipe_name": "Gemüsepfanne",
+        "ingredients": [
+            "2 bell peppers",
+            "1 onion",
+            "2 carrots",
+            "1 cup broccoli florets",
+            "2 tbsp soy sauce",
+            "1 tbsp sesame oil",
+            "1 tsp ginger, minced"
+        ],
+        "spices": [
+            "1 tsp garlic powder",
+            "1/2 tsp black pepper",
+            "1/4 tsp red pepper flakes"
+        ],
+        "last_cooked": null
+    },
+    {
+        "recipe_name": "Lentil Soup",
+        "original_recipe_name": "Linsensuppe",
+        "ingredients": [
+            "1 cup red lentils",
+            "1 onion, diced",
+            "2 carrots, sliced",
+            "2 celery stalks",
+            "1 can diced tomatoes",
+            "4 cups vegetable broth"
+        ],
+        "spices": [
+            "1 tsp cumin",
+            "1/2 tsp turmeric",
+            "1/2 tsp paprika",
+            "Salt and pepper to taste"
+        ],
+        "last_cooked": "2025-11-15"
+    },
+    {
+        "recipe_name": "Tofu Scramble",
+        "original_recipe_name": "Tofu-Rührei",
+        "ingredients": [
+            "2 blocks firm tofu",
+            "1/4 cup nutritional yeast",
+            "1 tbsp olive oil",
+            "1/2 onion, diced",
+            "1 bell pepper, diced",
+            "2 cups spinach"
+        ],
+        "spices": [
+            "1/2 tsp turmeric",
+            "1/2 tsp garlic powder",
+            "1/4 tsp black salt",
+            "Salt and pepper to taste"
+        ],
+        "last_cooked": null
+    }
+]
