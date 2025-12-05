@@ -1,3 +1,6 @@
+# Disclaimer
+This was just a fun little demo project to experiment with building an agent. Not intendend to be useful for anyone else.
+
 # Weekly Meals Planner
 
 An AI-powered meal planning assistant that helps you plan 2-3 weekly vegetarian/vegan meals through natural conversation.
